@@ -3,7 +3,7 @@
 # renovate: datasource=github-releases depName=mathjax packageName=mathjax/MathJax
 ARG MATHJAX_VERSION=2.7.9
 
-FROM ghcr.io/visualon/nginx:1.30.8@sha256:cd42295d5a5eaa1390de19ae9b3a755ab6162b4c031ddc1948583cd6e72804bc
+FROM ghcr.io/visualon/nginx:1.30.8@sha256:704ea8897a6cd906eff7d8dc31ee4aa48daf955a5d66f0b8c9e4a136b8bb8933
 
 ARG MATHJAX_VERSION
 
